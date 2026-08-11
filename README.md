@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi 👋, I'm Ashwini R
 
-<!--
-**ashwinirsriramu/ashwinirsriramu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineer | Embedded Systems Enthusiast 🇮🇳
 
-Here are some ideas to get you started:
+- 🔧 Skilled in **Embedded C, STM32, ARM and IoT**
+- 📡 Familiar with **UART, SPI and I2C**
+- 💻 Interested in **Embedded Firmware Development**
+- 🚀 Currently improving my skills in **STM32 and Embedded Systems**
+- 🪖 Developed projects including **Smart Helmet System and IoT projects**
+- 💼 Looking for opportunities in **Embedded/Firmware Development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+
+**Embedded C | C | STM32 | ARM | Arduino | ESP32 | UART | SPI | I2C | IoT**
+
+### 🤝 Connect with me
+
+💼 [LinkedIn](https://linkedin.com/in/ashwini-r-bb9768267)
